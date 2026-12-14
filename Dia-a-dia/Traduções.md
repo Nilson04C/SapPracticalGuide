@@ -1,0 +1,7 @@
+- [ ] Check código
+	- [ ] Check textos hardcoded
+	- [ ] Check Elementos de texto
+	- [ ] Check Texto de Seleção
+- [ ]  Check a denominação dos Elementos de textos
+- [ ] Check atualizador de tabelas/ALVs
+- [ ] Check Screen Paiter (se51)

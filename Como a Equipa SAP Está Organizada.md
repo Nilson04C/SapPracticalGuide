@@ -41,6 +41,7 @@ Características:
 Responsáveis pela configuração e parametrização do SAP.
 
 Atuam como ponte entre o negócio e as equipas técnicas.
+Estão divididos em diferentes áreas/equipas:
 
 ---
 
@@ -55,6 +56,7 @@ Responsável por:
 - Contas a receber.
 - Ativos.
 - Empréstimos e operações financeiras.
+obs (Mota-engil 2026): Costumam enviar trabalho frequentemente para a equipa técnica
 
 ### CO (Controlling)
 
@@ -90,7 +92,7 @@ Responsável por:
 - Gestão de stocks.
 - Aprovisionamento.
 
-Interage frequentemente com a equipa técnica.
+obs (Mota-engil 2026): Interage frequentemente com a equipa técnica.
 
 ---
 
@@ -106,7 +108,7 @@ Responsável por:
 - Manutenção preventiva.
 - Ordens de manutenção.
 
-Interage frequentemente com a equipa técnica.
+obs (Mota-engil 2026): Interage frequentemente com a equipa técnica.
 
 ---
 
@@ -121,7 +123,7 @@ Responsável por:
 
 Observação:
 
-- Em muitos projetos, parte do desenvolvimento é realizado por consultoras externas especializadas.
+obs (Mota-engil 2026): Em muitos projetos, parte do desenvolvimento é realizado por consultoras externas especializadas.
 
 ---
 

@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "f042f53741abad09",
+        "id": "4ce86ec5c52578c7",
         "type": "tabs",
         "children": [
           {
-            "id": "af5f3b4362f86d86",
+            "id": "40647d3f10d7727b",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Dia-a-dia/Traduções.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Traduções"
             }
           }
         ]
@@ -38,7 +42,7 @@
               "state": {
                 "sortOrder": "alphabetical",
                 "autoReveal": false,
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
@@ -95,7 +99,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Create Vault.md",
+                "file": "Sistema SAP/Transações.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -110,7 +114,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Create Vault.md",
+                "file": "ztecs.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -129,7 +133,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Sem título.base",
+                "file": "Início.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -195,23 +199,32 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "af5f3b4362f86d86",
+  "active": "40647d3f10d7727b",
   "lastOpenFiles": [
+    "Sistema SAP/Transações.md",
+    "Dia-a-dia/Traduções.md",
+    "Dia-a-dia",
+    "Sistema SAP/Sem título",
     "Sistema SAP/Objetos SAP.md",
-    "Como a Equipa SAP Está Organizada.md",
+    "Sistema SAP/Componentes Organizacionais SAP.md",
     "Início.md",
+    "hdd.md",
+    "2026-12-10.md",
+    "ztecs.md",
+    "Sem título.base",
+    "Sem título.md",
+    "Sem título.canvas",
+    "Como a Equipa SAP Está Organizada.md",
+    "images/iceberg image.jpg",
+    "file:C:/Users/nilson.cardoso/OneDrive - Mota-Engil/Documentos/Exercícios SAP + Documentação de Apoio/Clean Core - Resumo.pdf",
     "github.com/Nilson04C",
     "github.com",
-    "Sistema SAP/Componentes Organizacionais SAP.md",
-    "Sem título.md",
     "Sistema SAP",
-    "images/iceberg image.jpg",
     "Create Vault.md",
     "Sem título/desktop.ini",
     "images",
     "Pasted image 20261104154404.png",
     "Início.base",
-    "2026-11-04.md",
-    "Sem título.canvas"
+    "2026-11-04.md"
   ]
 }

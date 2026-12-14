@@ -172,22 +172,23 @@ Pergunta que responde:
 
 ## O Que Devo Aprender Primeiro?
 
-1. Domain
+1. Transaction
 
-2. Data Element
+2. Domain
 
-3. Table
+3. Data Element
 
-4. Search Help
+4. Table
 
 5. Program
 
-6. Class
+6. Search Help
 
-7. Transaction
+7. Function
+
+8. Class
+
 
 Quando perceberes a função destes objetos, os restantes tornam-se muito mais fáceis de compreender.
 
 ---
-
-A única alteração adicional que eu faria seria trocar o título **"Os Objetos Mais Comuns"** para **"Primeiros Objetos a Conhecer"**, porque reforça a ideia de percurso de aprendizagem em vez de catálogo de referência. Isso está mais alinhado com o objetivo do _SAP Practical Guide_.
